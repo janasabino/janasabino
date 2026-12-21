@@ -29,9 +29,9 @@ Analyse des besoins · Cadrage et suivi de projets de formation · Conception de
 
 Canva · Genially · Storyline · Rise · Moodle · LMS Lumen · ElevenLabs · Gemini Notebook
 
-### 🤖 IA, NLP & Data science
+### 🤖 IA, NLP & Data Science
 
-Learning Analytics · Python · spaCy · Machine Learning · Analyse de similarité textuelle · Analyse de sentiments · Classification de textes · Modélisation de topics
+Learning Analytics · Python · spaCy · Machine Learning · Analyse de similarité textuelle · Analyse de sentiments · Classification de textes · Modélisation thématique (topic modeling)
 
 ### 📋 Gestion de projet & collaboration
 
